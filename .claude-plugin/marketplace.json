@@ -1,0 +1,14 @@
+{
+  "name": "imeditor",
+  "owner": {
+    "name": "Creator-greyadstudio"
+  },
+  "description": "Reel editing skills for Claude Code.",
+  "plugins": [
+    {
+      "name": "reel-skills",
+      "source": "./",
+      "description": "Cinematic speed-ramp reels and viral reel style remixes."
+    }
+  ]
+}
