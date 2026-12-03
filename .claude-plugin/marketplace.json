@@ -17,6 +17,11 @@
         "repo": "artemnovitckii/claude-editing-skills"
       },
       "description": "Artem Novitckii's eleven video editing skills: six talking-head workflows and five photographic styles."
+    },
+    {
+      "name": "caption-fx",
+      "source": "./plugins/caption-fx",
+      "description": "Four premium caption looks for vertical reels: kinetic word captions, glow captions, 3D text orbiting the speaker, and ribbon talking-head captions. Free, offline tools."
     }
   ]
 }
