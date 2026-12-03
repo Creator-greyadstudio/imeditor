@@ -3,12 +3,20 @@
   "owner": {
     "name": "Creator-greyadstudio"
   },
-  "description": "Reel editing skills for Claude Code.",
+  "description": "Machuu's full reel editing setup for Claude Code.",
   "plugins": [
     {
       "name": "reel-skills",
       "source": "./",
       "description": "Cinematic speed-ramp reels and viral reel style remixes."
+    },
+    {
+      "name": "editing-skills",
+      "source": {
+        "source": "github",
+        "repo": "artemnovitckii/claude-editing-skills"
+      },
+      "description": "Artem Novitckii's eleven video editing skills: six talking-head workflows and five photographic styles."
     }
   ]
 }
